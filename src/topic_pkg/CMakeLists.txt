@@ -55,9 +55,8 @@ install(TARGETS
   subscriber_node_class
   DESTINATION lib/${PROJECT_NAME})
 
-  #打包发货
+  #launch文件夹的安装规则
   install(DIRECTORY launch
    DESTINATION share/${PROJECT_NAME}/
   )
-
 ament_package()

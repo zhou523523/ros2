@@ -11,3 +11,6 @@ __pycache__/
 *~
 *.log
 .DS_Store
+
+# Third-party simulation repo
+src/wpr_simulation2/

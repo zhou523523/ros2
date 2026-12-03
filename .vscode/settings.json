@@ -14,9 +14,6 @@
     "**/log/**": true
   },
   "files.trimTrailingWhitespace": true,
-  "editor.rulers": [
-    100
-  ],
   "ROS2.distro": "jazzy",
   "python.autoComplete.extraPaths": [
     "/opt/ros/jazzy/opt/gz_math_vendor/lib/python",

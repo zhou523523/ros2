@@ -13,6 +13,7 @@ find_package(ament_cmake REQUIRED)
 find_package(rclcpp REQUIRED)
 find_package(sensor_msgs REQUIRED)
 find_package(tf2 REQUIRED)
+find_package(geometry_msgs REQUIRED)
 
 if(BUILD_TESTING)
   find_package(ament_lint_auto REQUIRED)
@@ -29,7 +30,12 @@ endif()
 add_executable(imu_data src/imu_data.cpp)
 ament_target_dependencies(imu_data "rclcpp" "sensor_msgs" "tf2")
 
+add_executable(imu_behavior src/imu_behavior.cpp)
+ament_target_dependencies(imu_behavior "rclcpp" "sensor_msgs" "tf2" "geometry_msgs")
+
 install(TARGETS imu_data
   DESTINATION lib/${PROJECT_NAME})
 
+install(TARGETS imu_behavior
+  DESTINATION lib/${PROJECT_NAME})
 ament_package()
